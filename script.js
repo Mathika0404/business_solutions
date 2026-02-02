@@ -1,6 +1,5 @@
-// Simple button interaction (optional)
 document.querySelectorAll('.btn').forEach(button => {
   button.addEventListener('click', () => {
-    alert('Button clicked!');
+    window.location.href = "404.html";
   });
 });
